@@ -1,0 +1,30 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+/wrapper/
+build/
+app/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Android signing and release artifacts
+*.jks
+*.keystore
+*.apk
+*.aab
+*.ap_
+
+# Logs
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Local agent/tooling state
+.agents/
+.codex/
+.claude/
